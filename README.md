@@ -1,16 +1,21 @@
 # 👨‍💻 Carlos Henrique Ramos
 
-**Full-Stack Developer with a Back-end Focus | Software Analysis and Development**
+**Junior Developer @ Essentia Group | PHP · JavaScript/TypeScript**
 
-I hold a degree in Systems Analysis and Development from SENAC and currently work as a Back-End Developer at Nutrition Group, focusing on software maintenance, support, and continuous improvement.
+I hold a degree in Systems Analysis and Development from SENAC and currently work as a junior developer at Essentia Group, building and maintaining software with PHP and JavaScript.
 
 Previously, I interned at Intelbras, where I gained hands-on experience in software development, database management, process automation, and enterprise systems.
 
-I'm passionate about technology and continuously work on personal projects to strengthen my skills in software engineering, system architecture, and problem-solving.
+Right now I'm also studying AI agents, skills, and plugins — how coding agents plan, use tools, verify their own work, and how reusable skills can encode good engineering practice.
 
 ---
 
 ## 🚀 Featured Projects
+
+### 🧾 CORA-ERP
+Web management system for micro and small businesses: sales, inventory, customers, suppliers, and finance, with multi-company support and granular, per-action permissions.
+
+**Stack:** Next.js, TypeScript, NestJS, Prisma, PostgreSQL, Docker
 
 ### 📋 TaskIO
 A freelancer platform that connects professionals and clients through smart matching based on each person's work stack and tech skills.
@@ -19,41 +24,30 @@ A freelancer platform that connects professionals and clients through smart matc
 
 🌐 [Live Demo](https://task-io-7d3.pages.dev)
 
-### 🐳 ContainerLab 
+### 🐳 ContainerLab
 A study platform focused on Docker and Kubernetes.
 
 **Stack:** React, TypeScript, Tailwind CSS, Node.js, PostgreSQL
 
 🌐 [Live Demo](https://containerlab.vercel.app/course)
 
----
-
 ### 🌐 Personal Portfolio
 My personal website where I showcase projects, technologies, and professional information.
 
 **Stack:** React, Vite, Tailwind CSS
 
-🌐 [Live](https://carloshenriqr-portifolio-carlos.carloshenriqueramos41.workers.dev/)
-
----
-
-### 🤖 Personal & Academic Projects
-Collection of applications focused on APIs, automation, databases, and full-stack development.
-
-**Technologies:** Java, JavaScript, Node.js, PostgreSQL, React, PHP
+🌐 [Live](https://carlosdev.carloshenriqueramos41.workers.dev/)
 
 ---
 
 ## 🛠️ Languages & Tools
 
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="45" alt="Java" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="45" alt="PHP" />
   <img width="15" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="45" alt="JavaScript" />
   <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="45" alt="HTML5" />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="45" alt="CSS3" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="45" alt="TypeScript" />
   <img width="15" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="45" alt="React" />
   <img width="15" />
@@ -61,7 +55,9 @@ Collection of applications focused on APIs, automation, databases, and full-stac
   <img width="15" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="45" alt="PostgreSQL" />
   <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="45" alt="PHP" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="45" alt="Java" />
+  <img width="15" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="45" alt="Docker" />
   <img width="15" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="45" alt="Git" />
 </div>
@@ -106,6 +102,6 @@ Collection of applications focused on APIs, automation, databases, and full-stac
 
 ### 💡 Currently Focused On
 
-Backend Development • APIs • PostgreSQL • Cloud • DevOps • System Architecture
+PHP · JavaScript/TypeScript · APIs · PostgreSQL · AI Agents & Skills
 
 </div>
