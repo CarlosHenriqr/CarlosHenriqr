@@ -33,7 +33,7 @@ My personal website where I showcase projects, technologies, and professional in
 
 **Stack:** React, Vite, Tailwind CSS
 
-🌐 [Live](https://carlosdev.carloshenriqueramos41.workers.dev/)
+🌐 [Live](https://www.linkedin.com/in/carlos-henrique-ramosdev/)
 
 ---
 
