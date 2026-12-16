@@ -1,6 +1,6 @@
 # 👨‍💻 Carlos Henrique Ramos
 
-**Junior Developer @ Essentia Group | PHP · JavaScript/TypeScript**
+**Junior Developer @Essentia Group | PHP · JavaScript/TypeScript**
 
 I hold a degree in Systems Analysis and Development from SENAC and currently work as a junior developer at Essentia Group, building and maintaining software with PHP and JavaScript.
 
@@ -36,7 +36,7 @@ My personal website where I showcase projects, technologies, and professional in
 
 **Stack:** React, Vite, Tailwind CSS
 
-🌐 [Live](https://carlosdev.carloshenriqueramos41.workers.dev/)
+🌐 [Live](https://carloshenriqr-portifolio-carlos.carloshenriqueramos41.workers.dev/)
 
 ---
 
