@@ -2,7 +2,7 @@
 
 **Junior Developer @Essentia Group | PHP · JavaScript/TypeScript**
 
-I hold a degree in Systems Analysis and Development from SENAC and currently work as a junior developer at Essentia Group, building and maintaining software with PHP and JavaScript.
+I hold a degree in Systems Analysis and Development from SENAC and currently work as a back-end developer at Essentia Group, building and maintaining software with PHP and JavaScript.
 
 Previously, I interned at Intelbras, where I gained hands-on experience in software development, database management, process automation, and enterprise systems.
 
