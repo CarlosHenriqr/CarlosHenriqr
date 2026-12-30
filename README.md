@@ -78,10 +78,6 @@ My personal website where I showcase projects, technologies, and professional in
   <img src="https://streak-stats.demolab.com/?user=CarlosHenriqr&theme=dark&hide_border=true&locale=en" height="170" alt="GitHub Streak Stats" />
 </div>
 
-<div align="center">
-  <img src="https://pokereadme.murilonoguez.com.br/api?user=CarlosHenriqr&pokes=6,9,3,149,143,26" alt="Meu time Pokémon" />
-</div>
-
 ---
 
 ## 🌐 Connect With Me
